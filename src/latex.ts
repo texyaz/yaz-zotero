@@ -158,7 +158,7 @@ export interface AnnotationMark {
 }
 
 /**
- * The white-box marker (ADR-0030) whose span contains `offset`, innermost
+ * The white-box marker (ADR-0037) whose span contains `offset`, innermost
  * first, or `null` when the position is in no marker.
  *
  * The span runs from the backslash to the brace that closes the sentence, so

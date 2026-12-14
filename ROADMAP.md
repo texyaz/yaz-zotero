@@ -36,7 +36,7 @@ and is only acted on when exactly one item matches.
 
 ## Next
 
-- **White-box AI writing (ADR-0030, proposed).** Done: inside
+- **White-box AI writing (ADR-0037, proposed).** Done: inside
   `\ai[ANNKEY]{…}` / `\proofed[ANNKEY]{…}`, `Mod+Shift+O` opens the PDF at the
   highlight (`zotero.revealAnnotation`). Next: a "Proofed by human" tab listing
   every mark with its passage and the AI's comment, and turning `\ai` into

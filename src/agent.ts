@@ -1,10 +1,10 @@
 /**
- * Tools an AI agent can call through yaz's MCP server (ADR-0022, ADR-0031).
+ * Tools an AI agent can call through yaz's MCP server (ADR-0022, ADR-0038).
  *
  * This plugin's part of the white-box writing loop is the library: finding
  * sources, their highlights and their citation keys. Writing into the paper
  * — only ever as `\ai[HIGHLIGHT]{…}` — is the AI writing plugin's
- * (`com.yaz.ai`, ADR-0032).
+ * (`com.yaz.ai`, ADR-0039).
  */
 
 import type { App } from "@yaz/api";

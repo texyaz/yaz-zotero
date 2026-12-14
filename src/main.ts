@@ -142,7 +142,7 @@ export default class ZoteroPlugin extends Plugin {
     });
 
     // The same jump, as its own button: only ever the highlight behind a
-    // marked sentence (ADR-0030). Separate so the white-box step is visible
+    // marked sentence (ADR-0037). Separate so the white-box step is visible
     // under Connections, and reachable when a browser in between (noVNC)
     // swallows the shortcut.
     this.addCommand({
@@ -153,7 +153,7 @@ export default class ZoteroPlugin extends Plugin {
       callback: () => this.reveal(true),
     });
 
-    // Right-click on a work in the Citations tab (ADR-0032). The tab is
+    // Right-click on a work in the Citations tab (ADR-0039). The tab is
     // yaz's; showing the work in Zotero is this plugin's to offer.
     this.registerCitationAction({
       id: "show-in-zotero",
@@ -166,7 +166,7 @@ export default class ZoteroPlugin extends Plugin {
       },
     });
 
-    // What an AI agent may do through yaz's MCP server (ADR-0031): find
+    // What an AI agent may do through yaz's MCP server (ADR-0038): find
     // sources and highlights, and write only as \ai[KEY]{…}.
     for (const tool of agentTools({
       app: this.app,
@@ -195,7 +195,7 @@ export default class ZoteroPlugin extends Plugin {
    * Show what the cursor is on in Zotero, as precisely as the text allows.
    *
    * Inside a white-box marker, `\ai[KEY]{…}` or `\proofed[KEY]{…}`
-   * (ADR-0030), that is the highlight itself: the PDF opens at the passage the
+   * (ADR-0037), that is the highlight itself: the PDF opens at the passage the
    * sentence rests on. With several keys, the one under the cursor, or else the
    * one in the source whose `\cite` the cursor is on. Elsewhere it is the
    * source of the citation under the cursor, as before.
